@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h2 {
+    color: darkblue;
+}
+
+a.edit {
+    color: blue;
+}
+
+a.delete {
+    color: red;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+table th, table td {
+    border: 1px solid gray;
+    padding: 8px;
+    text-align: left;
+}
+
+table th {
+    background-color: royalblue;
+    color: white;
+}
+
+table tr {
+    background-color: lightblue;
+}
+
+input[type="text"], input[type="email"] {
+    padding: 5px;
+    width: 250px;
+    margin-bottom: 10px;
+}
